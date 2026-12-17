@@ -1,0 +1,34 @@
+{
+    "project": "Bank Customer Churn Prediction & Retention Analytics",
+    "model_type": "GradientBoostingClassifier",
+    "reference_threshold": 0.5,
+    "target": "Exited",
+    "target_mapping": {
+        "0": "Retained",
+        "1": "Churned"
+    },
+    "test_observations": 2000,
+    "actual_churn_rate": 0.204,
+    "metrics": {
+        "ROC_AUC": 0.877175399054094,
+        "PR_AUC_Average_Precision": 0.7282608088661233,
+        "Accuracy_at_0.50": 0.87,
+        "Precision_at_0.50": 0.7824427480916031,
+        "Recall_at_0.50": 0.5024509803921569,
+        "F1_at_0.50": 0.6119402985074627,
+        "Balanced_Accuracy_at_0.50": 0.7333234801458272,
+        "Brier_Score": 0.09778161509571887,
+        "Log_Loss": 0.3235331575057569
+    },
+    "risk_segments": {
+        "Low Risk": "Probability < 0.30",
+        "Medium Risk": "0.30 <= Probability < 0.60",
+        "High Risk": "Probability >= 0.60"
+    },
+    "important_notes": [
+        "Test set is used for final evaluation only.",
+        "Risk segments are descriptive probability bands.",
+        "Threshold 0.50 is a reference threshold.",
+        "Feature importance does not imply causality."
+    ]
+}

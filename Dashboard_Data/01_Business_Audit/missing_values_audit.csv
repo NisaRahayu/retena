@@ -1,0 +1,19 @@
+,missing_count,missing_percentage,data_type
+RowNumber,0,0.0,int64
+CustomerId,0,0.0,int64
+Surname,0,0.0,object
+CreditScore,0,0.0,int64
+Geography,0,0.0,object
+Gender,0,0.0,object
+Age,0,0.0,int64
+Tenure,0,0.0,int64
+Balance,0,0.0,float64
+NumOfProducts,0,0.0,int64
+HasCrCard,0,0.0,int64
+IsActiveMember,0,0.0,int64
+EstimatedSalary,0,0.0,float64
+Exited,0,0.0,int64
+Complain,0,0.0,int64
+Satisfaction Score,0,0.0,int64
+Card Type,0,0.0,object
+Point Earned,0,0.0,int64

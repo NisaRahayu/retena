@@ -1,0 +1,17 @@
+feature_name,feature_type,is_engineered
+CreditScore,numerical,False
+Age,numerical,False
+Tenure,numerical,False
+Balance,numerical,False
+NumOfProducts,numerical,False
+EstimatedSalary,numerical,False
+Satisfaction Score,numerical,False
+Point Earned,numerical,False
+HasCrCard,binary,False
+IsActiveMember,binary,False
+HasZeroBalance,binary,True
+HasMultipleProducts,binary,True
+Geography,categorical,False
+Gender,categorical,False
+Card Type,categorical,False
+AgeGroup,categorical,True

@@ -1,0 +1,28 @@
+transformed_feature_name
+CreditScore
+Age
+Tenure
+Balance
+NumOfProducts
+EstimatedSalary
+Satisfaction Score
+Point Earned
+HasCrCard
+IsActiveMember
+HasZeroBalance
+HasMultipleProducts
+Geography_France
+Geography_Germany
+Geography_Spain
+Gender_Female
+Gender_Male
+Card Type_DIAMOND
+Card Type_GOLD
+Card Type_PLATINUM
+Card Type_SILVER
+AgeGroup_26-35
+AgeGroup_36-45
+AgeGroup_46-55
+AgeGroup_56-65
+AgeGroup_66+
+AgeGroup_<=25

@@ -1,0 +1,21 @@
+{
+    "project": "Bank Customer Churn Prediction & Retention Analytics",
+    "source": "Google Sheets published CSV",
+    "total_records": 10000,
+    "total_columns": 18,
+    "target_column": "Exited",
+    "target_mapping": {
+        "0": "Retained",
+        "1": "Churned"
+    },
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "excluded_identifier_columns": [
+        "RowNumber",
+        "CustomerId",
+        "Surname"
+    ],
+    "potential_leakage_review": [
+        "Complain"
+    ]
+}

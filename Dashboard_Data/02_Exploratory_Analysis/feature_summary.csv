@@ -1,0 +1,14 @@
+feature,data_type,unique_values
+CreditScore,int64,460
+Age,int64,70
+Tenure,int64,11
+Balance,float64,6382
+NumOfProducts,int64,4
+HasCrCard,int64,2
+IsActiveMember,int64,2
+EstimatedSalary,float64,9999
+Satisfaction Score,int64,5
+Point Earned,int64,785
+Geography,object,3
+Gender,object,2
+Card Type,object,4

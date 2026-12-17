@@ -1,0 +1,49 @@
+{
+    "target": "Exited",
+    "total_observations": 10000,
+    "eda_features": [
+        "CreditScore",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "HasCrCard",
+        "IsActiveMember",
+        "EstimatedSalary",
+        "Satisfaction Score",
+        "Point Earned",
+        "Geography",
+        "Gender",
+        "Card Type"
+    ],
+    "numeric_features": [
+        "CreditScore",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "HasCrCard",
+        "IsActiveMember",
+        "EstimatedSalary",
+        "Satisfaction Score",
+        "Point Earned"
+    ],
+    "categorical_features": [
+        "Geography",
+        "Gender",
+        "Card Type"
+    ],
+    "identifier_columns": [
+        "RowNumber",
+        "CustomerId",
+        "Surname"
+    ],
+    "leakage_review_columns": [
+        "Complain"
+    ],
+    "statistical_tests": {
+        "categorical": "Chi-square test and Cramers V",
+        "numeric": "Mann-Whitney U and rank-biserial correlation",
+        "multiple_testing": "Benjamini-Hochberg FDR"
+    }
+}

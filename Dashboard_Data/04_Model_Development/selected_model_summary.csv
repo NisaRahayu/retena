@@ -1,0 +1,2 @@
+selected_model,best_cv_roc_auc,model_file
+Gradient Boosting,0.8629443518794965,Models/best_churn_model_cv.joblib

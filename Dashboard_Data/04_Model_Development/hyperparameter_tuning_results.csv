@@ -1,0 +1,4 @@
+Model,Best_CV_ROC_AUC,Best_Parameters
+Gradient Boosting,0.8629443518794965,"{""model__n_estimators"": 200, ""model__min_samples_leaf"": 10, ""model__max_depth"": 3, ""model__learning_rate"": 0.05}"
+XGBoost,0.8628290202348046,"{""model__subsample"": 0.85, ""model__reg_lambda"": 10.0, ""model__n_estimators"": 600, ""model__max_depth"": 4, ""model__learning_rate"": 0.02, ""model__colsample_bytree"": 0.7}"
+HistGradient Boosting,0.8627076691932082,"{""model__max_leaf_nodes"": 15, ""model__max_iter"": 250, ""model__learning_rate"": 0.03, ""model__l2_regularization"": 0.1}"

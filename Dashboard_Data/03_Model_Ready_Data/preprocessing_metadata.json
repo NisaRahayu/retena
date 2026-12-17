@@ -1,0 +1,66 @@
+{
+    "target": "Exited",
+    "target_mapping": {
+        "0": "Retained",
+        "1": "Churned"
+    },
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "full_customer_rows": 10000,
+    "test_size": 0.2,
+    "random_state": 42,
+    "feature_columns": [
+        "CreditScore",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "EstimatedSalary",
+        "Satisfaction Score",
+        "Point Earned",
+        "HasCrCard",
+        "IsActiveMember",
+        "HasZeroBalance",
+        "HasMultipleProducts",
+        "Geography",
+        "Gender",
+        "Card Type",
+        "AgeGroup"
+    ],
+    "numeric_features": [
+        "CreditScore",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "EstimatedSalary",
+        "Satisfaction Score",
+        "Point Earned"
+    ],
+    "binary_features": [
+        "HasCrCard",
+        "IsActiveMember",
+        "HasZeroBalance",
+        "HasMultipleProducts"
+    ],
+    "categorical_features": [
+        "Geography",
+        "Gender",
+        "Card Type",
+        "AgeGroup"
+    ],
+    "engineered_features": [
+        "AgeGroup",
+        "HasZeroBalance",
+        "HasMultipleProducts"
+    ],
+    "excluded_features": [
+        "Complain"
+    ],
+    "excluded_identifiers": [
+        "RowNumber",
+        "CustomerId",
+        "Surname"
+    ],
+    "preprocessing_pipeline": "Models/preprocessor.joblib"
+}

@@ -1,0 +1,19 @@
+column,description,data_type_group,initial_assessment
+RowNumber,Record (row) number.,Identifier,Exclude from predictors
+CustomerId,Customer identifier containing customer-specific values.,Identifier,Exclude from predictors
+Surname,Customer surname.,Personal identifier,Exclude from predictors
+CreditScore,Customer credit score.,Numerical,Candidate predictor
+Geography,Customer location.,Categorical,Candidate predictor
+Gender,Customer gender.,Categorical,Candidate predictor; assess relevance and fairness
+Age,Customer age.,Numerical,Candidate predictor
+Tenure,Number of years the customer has been with the bank.,Numerical,Candidate predictor
+Balance,Customer account balance.,Numerical,Candidate predictor
+NumOfProducts,Number of banking products held by the customer.,Numerical / discrete,Candidate predictor
+HasCrCard,Whether the customer has a credit card.,Binary,Candidate predictor
+IsActiveMember,Whether the customer is an active member.,Binary,Candidate predictor
+EstimatedSalary,Estimated customer salary.,Numerical,Candidate predictor
+Exited,Whether the customer left the bank.,Target,Target variable
+Complain,Whether the customer made a complaint.,Binary,Investigate timing and leakage risk
+Satisfaction Score,Customer score for complaint resolution.,Ordinal,"Investigate timing, meaning, and availability"
+Card Type,Type of card held by the customer.,Categorical,Candidate predictor; verify availability
+Point Earned,Points earned through credit card usage.,Numerical,Candidate predictor; verify availability

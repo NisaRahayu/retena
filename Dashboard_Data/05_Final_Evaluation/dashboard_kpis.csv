@@ -1,0 +1,11 @@
+KPI,Value,Metric_Type
+Test Customers,2000.0,Count
+Actual Churners,408.0,Count
+Actual Churn Rate,0.204,Rate
+ROC-AUC,0.877175399054094,Score
+PR-AUC,0.7282608088661233,Score
+Precision at 0.50,0.7824427480916031,Score
+Recall at 0.50,0.5024509803921569,Score
+F1 at 0.50,0.6119402985074627,Score
+High Risk Customers,194.0,Count
+High Risk Share,0.097,Rate

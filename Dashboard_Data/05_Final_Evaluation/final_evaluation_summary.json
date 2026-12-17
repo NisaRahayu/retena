@@ -1,0 +1,19 @@
+{
+    "selected_model_file": "/content/drive/MyDrive/Portofolio/Project 2/Artifacts/models/best_churn_model_cv.joblib",
+    "test_observations": 2000,
+    "actual_churners": 408,
+    "actual_churn_rate": 0.204,
+    "reference_threshold": 0.5,
+    "metrics": {
+        "ROC_AUC": 0.877175399054094,
+        "PR_AUC_Average_Precision": 0.7282608088661233,
+        "Accuracy_at_0.50": 0.87,
+        "Precision_at_0.50": 0.7824427480916031,
+        "Recall_at_0.50": 0.5024509803921569,
+        "F1_at_0.50": 0.6119402985074627,
+        "Balanced_Accuracy_at_0.50": 0.7333234801458272,
+        "Brier_Score": 0.09778161509571887,
+        "Log_Loss": 0.3235331575057569
+    },
+    "test_set_used_for_model_selection": false
+}

@@ -1,0 +1,28 @@
+Feature,Importance
+numeric__Age,0.3649401894308035
+numeric__NumOfProducts,0.2561756031793965
+numeric__IsActiveMember,0.1087158638209212
+numeric__Balance,0.08000372812460595
+categorical__Geography_Germany,0.05543179566986315
+numeric__HasMultipleProducts,0.04664764938726271
+categorical__AgeGroup_46-55,0.018158495482281177
+numeric__CreditScore,0.017410345976391423
+numeric__EstimatedSalary,0.013160683030653486
+categorical__Gender_Male,0.009453967478620854
+numeric__Point Earned,0.007229338441194679
+categorical__Gender_Female,0.005706995856217378
+categorical__AgeGroup_56-65,0.005256716043678448
+numeric__Tenure,0.0025615070553752914
+numeric__HasZeroBalance,0.002390153996838447
+categorical__AgeGroup_66+,0.0015300080201874622
+categorical__Geography_France,0.0011761898386405132
+categorical__AgeGroup_36-45,0.0011343840764398707
+numeric__HasCrCard,0.0010867108059844565
+categorical__Card Type_GOLD,0.0006132232029573246
+categorical__Geography_Spain,0.0004407477066931236
+categorical__Card Type_SILVER,0.0004368161139944677
+numeric__Satisfaction Score,0.00029410993181879256
+categorical__Card Type_DIAMOND,3.759364946417521e-05
+categorical__AgeGroup_26-35,7.183679715727745e-06
+categorical__Card Type_PLATINUM,0.0
+categorical__AgeGroup_<=25,0.0

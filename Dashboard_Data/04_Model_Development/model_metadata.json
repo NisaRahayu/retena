@@ -1,0 +1,33 @@
+{
+    "project": "Bank Customer Churn Prediction & Retention Analytics",
+    "selected_model": "Gradient Boosting",
+    "best_cv_roc_auc": 0.8629443518794965,
+    "validation_strategy": "Stratified 5-Fold Cross-Validation",
+    "random_state": 42,
+    "primary_metric": "ROC-AUC",
+    "test_set_used_for_model_selection": false,
+    "input_features": [
+        "CreditScore",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "EstimatedSalary",
+        "Satisfaction Score",
+        "Point Earned",
+        "HasCrCard",
+        "IsActiveMember",
+        "HasZeroBalance",
+        "HasMultipleProducts",
+        "Geography",
+        "Gender",
+        "Card Type",
+        "AgeGroup"
+    ],
+    "target": "Exited",
+    "target_mapping": {
+        "0": "Retained",
+        "1": "Churned"
+    },
+    "model_path": "Models/best_churn_model_cv.joblib"
+}
